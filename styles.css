@@ -1,0 +1,54 @@
+body{
+font-family:'Poppins',sans-serif;
+}
+
+/* COLORES */
+.bg-azul{ background:#1F3C88; }
+.fondo-azul{ background:#1F3C88; }
+.fondo-amarillo{ background:#F4B400; }
+.titulo-blanco{ color:white; }
+.titulo-azul{ color:#1F3C88; }
+
+/* HERO */
+.hero{ padding:35px 0; background:#f8f8f8; }
+.hero h1{ color:#1F3C88; font-weight:700; }
+
+.hero-img-container{
+display:flex;
+justify-content:center;
+}
+
+.hero-img{
+max-width:250px;
+width:75%;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* BOTONES */
+.btn-amarillo{
+background:#F4B400;
+color:white;
+padding:10px 25px;
+border-radius:25px;
+font-weight:600;
+}
+.btn-amarillo:hover{ background:#d99f00; }
+
+/* SECCIONES */
+.seccion{ padding:80px 0; }
+
+/* CARDS */
+.card-producto{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+.card-producto:hover{
+transform: scale(1.05);
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* AGREGA AQUÍ TODO EL RESTO DE TU CSS (tal cual lo tenías) */
